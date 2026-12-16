@@ -6,11 +6,11 @@ const GITHUB_URL = 'https://github.com/dunnoconnor'
 
 const projects = [
   {
-    title: 'Mojo GPU Puzzles',
+    title: 'Mojo 101',
     org: 'Modular',
     description:
-      'The primary onramp for GPU programming in Mojo: a hands-on series of puzzles I improved, updated, and refactored.',
-    link: 'https://puzzles.modular.com/',
+      'A live Mojo programming course I led on YouTube, X, and LinkedIn, with over 15,000 views.',
+    link: 'https://www.youtube.com/playlist?list=PLephU2ASKbuw',
   },
   {
     title: 'MAX LLM Book',
@@ -26,36 +26,6 @@ const projects = [
       'A browser game I designed and built that teaches Mojo syntax through the compiler.',
     link: 'https://github.com/modular/mojo-quest',
   },
-]
-
-const talks = [
-  {
-    title: 'ChatGPT for Data Analysis',
-    detail: 'Workshop for 555 data analysts, the most attended event in the Multiverse community series',
-    link: 'https://vimeo.com/1074339613/e6a0683bec',
-  },
-  {
-    title: 'GitHub Copilot + Jira via MCP',
-    detail: 'Demo of connecting a code assistant to project tooling with the Model Context Protocol',
-    link: 'https://www.youtube.com/watch?v=RHwBF22mFn4',
-  },
-  {
-    title: 'Introduction to Algorithmic Problem Solving',
-    detail: 'Lesson on problem-solving strategies for interviews and everyday programming',
-    link: 'https://www.youtube.com/watch?v=OgI2jbfDLNg',
-  },
-  {
-    title: 'UI Design Principles',
-    detail: 'Lesson on visual hierarchy, accessibility, and design patterns for web apps',
-    link: 'https://www.youtube.com/watch?v=1X2pfSdiopw',
-  },
-]
-
-const highlights = [
-  'Live Mojo programming course on YouTube, X, and LinkedIn with over 15,000 views',
-  'Speaker on AI adoption at the 2025 Chief AI Officer Summit in New York',
-  'Software engineering bootcamps for 100+ developers with a 96% completion rate',
-  'Grew Computer Science enrollment 600% as a public high school teacher in Lawrence, MA',
 ]
 
 function ExternalLink({ href, children, ...rest }) {
@@ -99,23 +69,6 @@ function App() {
           ))}
         </div>
 
-        <ul className="highlights">
-          {highlights.map((h) => (
-            <li key={h}>{h}</li>
-          ))}
-        </ul>
-      </section>
-
-      <section>
-        <h2>Workshops &amp; lessons</h2>
-        <ul className="talks">
-          {talks.map((t) => (
-            <li key={t.title}>
-              <ExternalLink href={t.link}>{t.title}</ExternalLink>
-              <span>{t.detail}</span>
-            </li>
-          ))}
-        </ul>
       </section>
 
       <footer>© {new Date().getFullYear()} Michael Dunn-OConnor</footer>
